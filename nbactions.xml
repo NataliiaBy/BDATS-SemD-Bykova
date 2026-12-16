@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+  <action><actionName>run</actionName><packagings><packaging>jar</packaging></packagings>
+    <goals><goal>process-classes</goal><goal>org.codehaus.mojo:exec-maven-plugin:3.1.0:exec</goal></goals>
+    <properties><exec.executable>java</exec.executable><exec.args>-classpath %classpath ${exec.mainClass}</exec.args><exec.mainClass>home.semd.app.PROGGRAF</exec.mainClass></properties>
+  </action>
+  <action><actionName>debug</actionName><packagings><packaging>jar</packaging></packagings>
+    <goals><goal>process-classes</goal><goal>org.codehaus.mojo:exec-maven-plugin:3.1.0:exec</goal></goals>
+    <properties><exec.executable>java</exec.executable><exec.args>-agentlib:jdwp=transport=dt_socket,server=n,address=${jpda.address} -classpath %classpath ${exec.mainClass}</exec.args><exec.mainClass>home.semd.app.PROGGRAF</exec.mainClass><jpda.listen>true</jpda.listen></properties>
+  </action>
+</actions>

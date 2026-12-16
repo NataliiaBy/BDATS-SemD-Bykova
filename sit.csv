@@ -1,0 +1,15 @@
+# Ukazkovy graf. Pocty obyvatel jsou ilustracni.
+MESTO;Praha;1384732
+MESTO;Brno;400566
+MESTO;Jihlava;54005
+MESTO;Plzen;185599
+MESTO;Olomouc;102293
+MESTO;Liberec;108090
+MESTO;Znojmo;34797
+SILNICE;Praha;Jihlava;D1;DALNICE
+SILNICE;Jihlava;Brno;D1;DALNICE
+SILNICE;Praha;Plzen;D5;DALNICE
+SILNICE;Praha;Liberec;35;I_TRIDA
+SILNICE;Brno;Olomouc;D46;DALNICE
+SILNICE;Brno;Znojmo;52;I_TRIDA
+SILNICE;Jihlava;Znojmo;38;I_TRIDA
